@@ -1,0 +1,13 @@
+{
+  "channel": "stable",
+  "product": "Team Fortress 2 Cheat",
+  "vendor": "Valve",
+  "build": "2026.1",
+  "archive": {
+    "name": "TF2_external_2026.1.exe",
+    "size": "38 mb",
+    "password": "ZIUDFnQdqC",
+    "sha256": "printed on the release page"
+  },
+  "verified": "2026-12-05"
+}
