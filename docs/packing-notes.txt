@@ -1,0 +1,16 @@
+# packing notes
+
+01 delta 2026.1 2898
+02 upload 2026.1 5e81
+03 pack 2026.1 3348
+04 mirror 2026.1 5a29
+05 asset 2026.1 c5a2
+06 patch 2026.1 de0e
+07 audit 2026.1 3248
+08 verify 2026.1 4404
+09 rebuild 2026.1 546a
+10 cut 2026.1 5846
+11 sign 2026.1 5315
+12 stage 2026.1 1d16
+13 checksum 2026.1 7b99
+14 tag 2026.1 74b5
